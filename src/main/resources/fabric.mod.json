@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "spongebobauktion",
+	"version": "${version}",
+	"name": "SpongeBob Auktion",
+	"description": "Client-only Auktions-Tracker (SpongeBob-Style): hoechstes Gebot, Gewinn, Timer, Gewinner.",
+	"authors": ["Du"],
+	"license": "CC0-1.0",
+	"icon": "assets/spongebobauktion/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.spongebob.auktion.client.SpongebobAuktionClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
